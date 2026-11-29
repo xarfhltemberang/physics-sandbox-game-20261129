@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TUMBLEYARD — Physics Sandbox</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div class="title">
+      <h1>TUMBLEYARD</h1>
+      <p>Build it. Drop it. Watch it tumble. Reach the red line!</p>
+    </div>
+    <div class="stats">
+      <div class="stat"><span class="label">PARTS</span><span class="value" id="stat-parts">0</span></div>
+      <div class="stat"><span class="label">BEST HEIGHT</span><span class="value" id="stat-height">0.0 m</span></div>
+      <div class="stat"><span class="label">STATUS</span><span class="value" id="stat-status">BUILD — reach the line!</span></div>
+    </div>
+  </header>
+
+  <div id="stage">
+    <canvas id="game" width="1280" height="720"></canvas>
+    <div id="banner" class="hidden"></div>
+    <div id="hint"></div>
+  </div>
+
+  <nav id="toolbar" aria-label="Build toolbar"></nav>
+
+  <footer id="howto">
+    <b>How to play:</b> pick a tool below, then drag or click on the yard.
+    Beams and blocks hold weight, ropes hang, pins anchor, wheels roll, bombs ruin everything.
+    Grab any part to drag it around — flick to throw it. <b>Space</b> pauses, <b>G</b> flips gravity, <b>C</b> clears the yard.
+    Get any part of your construction above the red goal line to win the round.
+  </footer>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
